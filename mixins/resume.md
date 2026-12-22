@@ -6,6 +6,15 @@ description: "Cache, save and resume a long job without repeating work. Read bef
 
 # resume
 
+## Paste this
+
+```text
+Do this job so it can stop at any point and continue in a new session. Save progress to a file outside the
+repository after every item, with what each result depends on. When you resume, read that file instead of
+relying on chat, tell me what is done, what is next and what may be out of date, and rerun anything whose
+inputs changed.
+```
+
 ## Why
 
 Any long job can stop at any point. Chat memory is not a record, and repeating finished work wastes time and can give a different answer.
