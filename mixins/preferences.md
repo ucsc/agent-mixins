@@ -33,8 +33,8 @@ People differ in how much they want to drive. A skill should adapt to the person
 - **PREFS-7:** Preferences never relax rules on secrets, private data or honest reporting.
 - **PREFS-8:** Let the person choose mixins, in general or for one skill: always, ask or off. Asking for one by name turns it
   on for that task.
-- **PREFS-9:** A plugin may keep its own file for each person, so preferences can differ between kinds of work. Offer to
-  start it from one the person already has.
+- **PREFS-9:** A person may keep separate preferences for different kinds of work. Offer to start a new set from one
+  they already have.
 
 ## When not to use it
 
