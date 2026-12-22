@@ -1,6 +1,6 @@
 {
   "name": "agent-mixins",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Working patterns (\"mixins\") that any agent skill can apply: walk, resume, prove-or-debunk, preferences, test meta evaluation and retro. Each describes behavior, not implementation.",
   "author": {
     "name": "UCSC ITS"
