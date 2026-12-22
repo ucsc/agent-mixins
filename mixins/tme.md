@@ -39,14 +39,15 @@ different every time. For example:
 - **TME-1:** Challenge each test. By default, break the behavior it guards, run only that test, and see it fail.
 - **TME-2:** Count a catch only when the expected assertion fails. A setup, build or timeout failure is not a catch.
 - **TME-3:** Check each assertion that matters separately, because an early failure hides the later ones.
-- **TME-4:** Restore the exact original bytes, even if the run is interrupted, then see the test pass again.
+- **TME-4:** Leave the code exactly as it was, even if the run is interrupted, then see the test pass again.
 - **TME-5:** Never discard someone else's uncommitted changes while restoring.
 - **TME-6:** Scale to the cost: several breaks for a fast unit test, one or two for a slow end-to-end test.
 - **TME-7:** For an end-to-end test, see it pass reliably before breaking anything, so a flaky failure is not counted.
 - **TME-8:** Report what was broken and whether it was caught. Leave no broken code in the working files.
 - **TME-9:** Keep a short record of each challenge in words: the behavior broken, the test expected to catch it, the result
   and the commit it was run on. Words outlast a diff, because a later reader can recreate the break in changed code.
-- **TME-10:** If exact proof matters, also keep the diff with its commit. It still applies to that commit when the code moves on.
+- **TME-10:** If exact proof matters, also keep enough to repeat the exact break on the same version of the code, even after the
+  code moves on.
 - **TME-11:** Choose the challenge that fits the test and its risk, and say why. Reading alone can show that a test is weak, but
   only a run shows that it catches something.
 
