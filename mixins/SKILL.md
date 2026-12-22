@@ -1,6 +1,6 @@
 ---
 name: mixins
-description: Shared working patterns that combine with any other skill. Use when the user says walk, one by one, look back, resume, pick up where we left off, prove or debunk, is this real, my preferences, test meta evaluation (TME), retro, lessons learned, stuck in a loop, how deep to go, gap report, report first, token usage, or what did this cost, or when another skill names one of these mixins.
+description: Shared working patterns that combine with any other skill. Use when the user says walk, one by one, look back, resume, pick up where we left off, prove or debunk, is this real, my preferences, test meta evaluation (TME), retro, lessons learned, stuck in a loop, how deep to go, gap report, report first, token usage, what did this cost, branch survey, or what needs merging, or when another skill names one of these mixins.
 ---
 
 # Mixins
@@ -20,6 +20,7 @@ work is carried out, not what the work is. The skill that owns the task keeps it
    - Choosing how deep to check, or before a slow or costly step: [effort](effort.md)
    - Two things that should agree, or a request with more than one direction: [report-first](report-first.md)
    - What the work cost, and how to spend less: [token-analysis](token-analysis.md)
+   - Which branches are merged, waiting or need a pull request, and consolidating them: [branch-survey](branch-survey.md)
 3. Mixins combine. For example, walk sets the pace while prove-or-debunk settles each item.
 
 The user's instructions come before any mixin.
