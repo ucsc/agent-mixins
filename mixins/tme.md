@@ -36,7 +36,7 @@ different every time. For example:
 
 ## Expected behavior
 
-- **TME-1:** Break the behavior the test guards, run only that test, and see it fail.
+- **TME-1:** Challenge each test. By default, break the behavior it guards, run only that test, and see it fail.
 - **TME-2:** Count a catch only when the expected assertion fails. A setup, build or timeout failure is not a catch.
 - **TME-3:** Check each assertion that matters separately, because an early failure hides the later ones.
 - **TME-4:** Restore the exact original bytes, even if the run is interrupted, then see the test pass again.
