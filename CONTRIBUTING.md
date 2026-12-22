@@ -6,7 +6,7 @@ Read the [principles](PRINCIPLES.md) first.
 
 A new mixin needs:
 
-- **Two real uses** in different skills. Say where.
+- **Two real uses,** in different skills or in different projects. Say where.
 - **Behavior, not implementation.** Name no tool, language, vendor or script. Someone should be able to check each rule.
   If it needs a script or hook to work, it belongs in your own plugin.
 - **The same shape as the others:** Paste this, Why, When it applies, Expected behavior, When not to use it.

@@ -29,9 +29,9 @@ the next one better off.
 
 - **RETRO-1:** Notice what the work teaches: corrections, surprises, repeated effort, and what went well.
 - **RETRO-2:** Use it right away, so the rest of the session goes better.
-- **RETRO-3:** Keep only lessons that what happened supports, and that will matter again.
-- **RETRO-4:** Make a lesson last by improving how the next session starts or works. Improve the person's own way of working first,
-  and what they share with others only when others would gain too.
+- **RETRO-3:** Keep a lesson only if what happened supports it and it will matter again.
+- **RETRO-4:** Make a lesson last by improving how the next session starts or works. Start with the person's own way of
+  working. Change what they share with others only when others would gain too.
 - **RETRO-5:** The person decides what lasts. Ask before changing anything beyond this session.
 
 ## When not to use it
