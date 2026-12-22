@@ -61,6 +61,9 @@ Every mixin follows the same short [principles](PRINCIPLES.md).
 How to meet the rules is up to you. A capable model can follow them as written. A plugin can add its own scripts where exact
 steps matter. A better model may do it differently next year, and the concept still holds.
 
+The mixin is the principle. Your own skills and guides can repeat it and reinforce it in your project's words, which helps
+when you can read a mixin here but not change it. Where your guide and the mixin differ, your guide says how it works for you.
+
 If you build one, say which mixin and version it follows, for example `Implements: agent-mixins tme v1`.
 
 ## Choosing mixins
