@@ -2,6 +2,8 @@
 
 Open an issue or a pull request against `develop`.
 
+Read the [principles](PRINCIPLES.md) first.
+
 A new mixin needs:
 
 - **Two real uses** in different skills. Say where.

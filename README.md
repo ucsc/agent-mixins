@@ -48,6 +48,8 @@ Without mixins, every skill would repeat the same instructions, and the copies w
 This repository has no scripts, hooks or implementations, on purpose. Each mixin says why it exists and what behavior to
 expect, as short numbered rules such as `TME-2`. It names no tool or language.
 
+Every mixin follows the same short [principles](PRINCIPLES.md).
+
 How to meet the rules is up to you. A capable model can follow them as written. A plugin can add its own scripts where exact
 steps matter. A better model may do it differently next year, and the concept still holds.
 
@@ -90,6 +92,10 @@ What shaped them:
 /plugin marketplace add ucsc/agent-mixins
 /plugin install agent-mixins@agent-mixins
 ```
+
+Updates are off by default. To get new and changed mixins automatically, run `/plugin`, open the **Marketplaces** tab, select
+`agent-mixins` and turn on auto-update. To update once by hand, run `claude plugin update agent-mixins@agent-mixins` in your
+shell.
 
 Or copy the `mixins` folder into your own skills folder. The rules are plain Markdown in [`mixins/`](mixins/), so other agents can read them too.
 
