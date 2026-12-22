@@ -91,6 +91,10 @@ What shaped them:
 /plugin install agent-mixins@agent-mixins
 ```
 
+Updates are off by default. To get new and changed mixins automatically, run `/plugin`, open the **Marketplaces** tab, select
+`agent-mixins` and turn on auto-update. To update once by hand, run `claude plugin update agent-mixins@agent-mixins` in your
+shell.
+
 Or copy the `mixins` folder into your own skills folder. The rules are plain Markdown in [`mixins/`](mixins/), so other agents can read them too.
 
 ## Contributing
