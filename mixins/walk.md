@@ -6,6 +6,15 @@ description: "Work an ordered list one item at a time with the user. Read when t
 
 # walk
 
+## Paste this
+
+```text
+Work through this list with me one item at a time. Read it all first, put anything that decides other items at
+the top, and tell me the order. For each item, show what it is, what you checked, what you did not, and one
+recommendation. Then stop and wait for my decision. Record each outcome as we go, and finish with what is
+still open.
+```
+
 ## Why
 
 Keep the user and the agent looking at the same thing. A long list handled all at once hides decisions and loses follow-ups.

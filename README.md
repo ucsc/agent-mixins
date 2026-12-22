@@ -3,11 +3,25 @@
 Working patterns that any agent skill can apply. We call them mixins: each one changes *how* work is done and combines with
 the skill that owns the task.
 
-- **walk:** work a list one item at a time, together
-- **resume:** save progress and continue later without repeating work
-- **prove-or-debunk:** settle a claim with an experiment and a control
-- **preferences:** adapt to how each person likes to work
-- **tme:** test meta evaluation, which proves a test can fail for the right reason
+- [walk](mixins/walk.md): work a list one item at a time, together
+- [resume](mixins/resume.md): save progress and continue later without repeating work
+- [prove-or-debunk](mixins/prove-or-debunk.md): settle a claim with an experiment and a control
+- [preferences](mixins/preferences.md): adapt to how each person likes to work
+- [tme](mixins/tme.md): test meta evaluation, which asks whether a test would notice if something went wrong
+
+## Use one
+
+Nothing to install. Pick whichever is easiest:
+
+- **Paste it.** Open a mixin above and copy its "Paste this" prompt into any AI tool.
+- **Give your agent the link.** For example:
+
+  ```text
+  Read https://github.com/ucsc/agent-mixins/blob/main/mixins/tme.md and follow it for this task.
+  ```
+
+  Links to `main` always give the latest version. To keep one fixed version, press `y` on the GitHub page and use that link.
+- **Install the skill,** if you use these often. See [Install](#install).
 
 ## What is a mixin?
 
@@ -47,6 +61,22 @@ Only a short index loads by default. A mixin's text is read when it is used.
 - **In a skill:** point to the mixins that suit it.
 - **For yourself:** list your choices in your preferences, such as "walk: always for pull requests" or "resume: off".
 
+## Status: patterns we are testing
+
+These come from daily use. They are not proven best practices. We have not yet measured whether each one changes what a model
+does, and strong models may already do some of this. We plan to run the same tasks with and without a mixin, publish what we
+find, and cut rules that make no difference.
+
+What shaped them:
+
+- [SkillsBench](https://arxiv.org/abs/2602.12670): skills raised average pass rates, and small, focused ones beat large bundles.
+- [Evaluating AGENTS.md](https://arxiv.org/abs/2602.11988): always-loaded context files generally did not improve success, and
+  raised cost by over 20% on average.
+- [Agent Skills best practices](https://agentskills.io/skill-creation/best-practices): add what the agent lacks, and leave out
+  what it knows.
+- [Anthropic's skill guidance](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices): be concise,
+  load details only when needed, and test with and without.
+
 ## Related work
 
 - [nbp-skillforge](https://github.com/nbpadilha/nbp-skillforge) builds skills from shared text and checks for drift. It
@@ -61,7 +91,7 @@ Only a short index loads by default. A mixin's text is read when it is used.
 /plugin install agent-mixins@agent-mixins
 ```
 
-Or copy the `skills/mixins` folder into your own skills folder. The rules are plain Markdown in [`skills/mixins/references/`](skills/mixins/references/), so other agents can read them too.
+Or copy the `mixins` folder into your own skills folder. The rules are plain Markdown in [`mixins/`](mixins/), so other agents can read them too.
 
 ## Contributing
 

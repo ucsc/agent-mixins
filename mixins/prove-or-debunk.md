@@ -6,6 +6,15 @@ description: "Settle claims that may be false, each with one experiment, one con
 
 # prove-or-debunk
 
+## Paste this
+
+```text
+Settle each of these claims before we act on it. State the claim and what would make it false. Look for
+existing evidence, then run the cheapest experiment that can settle it, with a control that should give the
+other answer. Give one verdict each: proved, debunked or unsettled, with the evidence. Do not change or post
+anything yet.
+```
+
 ## Why
 
 Acting on a false claim costs real work and trust. A verdict needs evidence that could have gone the other way.

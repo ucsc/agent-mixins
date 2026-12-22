@@ -6,6 +6,14 @@ description: "Apply how this person likes to work. Read at the start of work in 
 
 # preferences
 
+## Paste this
+
+```text
+Before you start, ask me in one short message how much I want to drive, what I like and dislike, and whether
+to allow, ask or never for commit, push, merge and force-push. Follow my answers from then on. Anything I did
+not mention means ask. Offer to save them in a private file outside the repository, in my own words.
+```
+
 ## Why
 
 People differ in how much they want to drive. A skill should adapt to the person instead of holding fixed opinions.

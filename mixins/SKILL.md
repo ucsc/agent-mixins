@@ -10,11 +10,11 @@ work is carried out, not what the work is. The skill that owns the task keeps it
 
 1. If the owning skill or plugin has its own implementation of the mixin, use that. It fits the project's tools.
 2. Otherwise read the one reference that applies, and meet its expected behavior in whatever way suits the task:
-   - Working through a list with the user: [walk](references/walk.md)
-   - A job that may outlast the session, or continuing one: [resume](references/resume.md)
-   - A claim that may be false: [prove-or-debunk](references/prove-or-debunk.md)
-   - How this person likes to work: [preferences](references/preferences.md)
-   - Writing, changing or reviewing a test: [tme](references/tme.md)
+   - Working through a list with the user: [walk](walk.md)
+   - A job that may outlast the session, or continuing one: [resume](resume.md)
+   - A claim that may be false: [prove-or-debunk](prove-or-debunk.md)
+   - How this person likes to work: [preferences](preferences.md)
+   - Writing, changing or reviewing a test: [tme](tme.md)
 3. Mixins combine. For example, walk sets the pace while prove-or-debunk settles each item.
 
 The user's instructions come before any mixin.

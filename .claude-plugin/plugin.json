@@ -12,5 +12,8 @@
     "agents"
   ],
   "repository": "https://github.com/ucsc/agent-mixins",
-  "license": "MIT"
+  "license": "MIT",
+  "skills": [
+    "./mixins"
+  ]
 }
