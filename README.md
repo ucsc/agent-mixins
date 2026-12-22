@@ -15,7 +15,7 @@ They are not tied to one kind of project. Most are general rules for getting thr
 - [effort](mixins/effort.md): use the cheapest check that settles the question, and agree the depth first
 - [report-first](mixins/report-first.md): compare and report the gaps before changing anything
 - [token-analysis](mixins/token-analysis.md): find where the effort went, and how to spend less next time
-- [branch-survey](mixins/branch-survey.md): sort every branch by state, such as merged, waiting or needs a pull request, then consolidate
+- [survey](mixins/survey.md): look across a whole list first, to sort, measure and rank it before working on it
 
 ## Use one
 
