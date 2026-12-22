@@ -1,7 +1,7 @@
 ---
 name: preferences
 version: 1
-description: "Apply how this person likes to work. Read at the start of work in any skill that supports preferences."
+description: "Apply how this person likes to work. Read at the start of work, in any session, skill, plugin or agent."
 ---
 
 # preferences
@@ -16,23 +16,25 @@ not mention means ask. Offer to save them in a private file outside the reposito
 
 ## Why
 
-People differ in how much they want to drive. A skill should adapt to the person instead of holding fixed opinions.
+People differ in how much they want to drive. An agent should adapt to the person instead of holding fixed opinions.
 
 ## When it applies
 
-- Always, when a skill supports it.
+- At the start of work, in any session, skill, plugin or agent.
 
 ## Expected behavior
 
 - **PREFS-1:** Keep one free-form local file per person, outside every repository. It needs no required headings.
 - **PREFS-2:** If there is no file, ask once in one short message, and save the answers in the person's own words. If they skip it, do not ask again.
-- **PREFS-3:** Follow this order: what the user says now, their own standing instructions, this file, then the skill's suggestions.
+- **PREFS-3:** Follow this order: what the user says now, their own standing instructions, this file, then the suggestions of whatever skill, plugin or agent is in use.
 - **PREFS-4:** Save only what the person said. Offer to add a lasting preference when they state one, and never guess from behavior.
 - **PREFS-5:** For actions such as commit, push, merge and force-push, support allow, ask and never. Not set means ask.
 - **PREFS-6:** Permission for one action does not cover another.
 - **PREFS-7:** Preferences never relax rules on secrets, private data or honest reporting.
-- **PREFS-8:** Let the person choose mixins, in general or for one skill: always, ask or off. Asking for one by name turns it
+- **PREFS-8:** Let the person choose mixins, in general or for one kind of work: always, ask or off. Asking for one by name turns it
   on for that task.
+- **PREFS-9:** A person may keep separate preferences for different kinds of work. Offer to start a new set from one
+  they already have.
 
 ## When not to use it
 
