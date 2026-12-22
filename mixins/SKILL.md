@@ -8,8 +8,7 @@ description: Shared working patterns that combine with any other skill. Use when
 The name comes from programming: a mixin is a small behavior added to something that already has its own job. Here it changes how
 work is carried out, not what the work is. The skill that owns the task keeps its own steps, evidence standard and approvals.
 
-1. If the owning skill or plugin has its own implementation of the mixin, use that. It fits the project's tools.
-2. Otherwise read the one reference that applies, and meet its expected behavior in whatever way suits the task:
+1. Read the one reference that applies. It holds the rules:
    - Working through a list with the user, or looking back at finished work: [walk](walk.md)
    - A job that may outlast the session, or continuing one: [resume](resume.md)
    - A claim that may be false: [prove-or-debunk](prove-or-debunk.md)
@@ -21,6 +20,8 @@ work is carried out, not what the work is. The skill that owns the task keeps it
    - Two things that should agree, or a request with more than one direction: [report-first](report-first.md)
    - What the work cost, and how to spend less: [token-analysis](token-analysis.md)
    - Which branches are merged, waiting or need a pull request, and consolidating them: [branch-survey](branch-survey.md)
+2. If the owning skill or plugin has its own guide for the mixin, read that too. It says how the rules are met with the
+   project's tools, and it wins where the two differ. Otherwise meet the rules in whatever way suits the task.
 3. Mixins combine. For example, walk sets the pace while prove-or-debunk settles each item.
 
 The user's instructions come before any mixin.
