@@ -3,12 +3,18 @@
 Working patterns that any agent skill can apply. We call them mixins: each one changes *how* work is done and combines with
 the skill that owns the task.
 
+They are not tied to one kind of project. Most are general rules for getting through a list of work with an agent.
+
 - [walk](mixins/walk.md): work a list one item at a time, together, looking forward or back
 - [resume](mixins/resume.md): save progress and continue later without repeating work
 - [prove-or-debunk](mixins/prove-or-debunk.md): settle a claim with an experiment and a control
 - [preferences](mixins/preferences.md): adapt to how each person likes to work
 - [tme](mixins/tme.md): test meta evaluation, which asks whether a test would notice if something went wrong
 - [retro](mixins/retro.md): let the work improve how the work is done, in this session and the next
+- [watchdog](mixins/watchdog.md): stop repeating a step that keeps failing the same way
+- [effort](mixins/effort.md): use the cheapest check that settles the question, and agree the depth first
+- [report-first](mixins/report-first.md): compare and report the gaps before changing anything
+- [token-analysis](mixins/token-analysis.md): find where the effort went, and how to spend less next time
 
 ## Use one
 
