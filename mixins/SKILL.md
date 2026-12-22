@@ -1,6 +1,6 @@
 ---
 name: mixins
-description: Shared working patterns that combine with any other skill. Use when the user says walk, one by one, look back, resume, pick up where we left off, prove or debunk, is this real, my preferences, or test meta evaluation (TME), or when another skill names one of these mixins.
+description: Shared working patterns that combine with any other skill. Use when the user says walk, one by one, look back, resume, pick up where we left off, prove or debunk, is this real, my preferences, test meta evaluation (TME), retro, or lessons learned, or when another skill names one of these mixins.
 ---
 
 # Mixins
@@ -15,6 +15,7 @@ work is carried out, not what the work is. The skill that owns the task keeps it
    - A claim that may be false: [prove-or-debunk](prove-or-debunk.md)
    - How this person likes to work: [preferences](preferences.md)
    - Writing, changing or reviewing a test: [tme](tme.md)
+   - Learning from the work, now or from an earlier session: [retro](retro.md)
 3. Mixins combine. For example, walk sets the pace while prove-or-debunk settles each item.
 
 The user's instructions come before any mixin.

@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "agent-mixins",
-      "description": "Working patterns (\"mixins\") that any agent skill can apply: walk, resume, prove-or-debunk, preferences and test meta evaluation. Each describes behavior, not implementation.",
+      "description": "Working patterns (\"mixins\") that any agent skill can apply: walk, resume, prove-or-debunk, preferences, test meta evaluation and retro. Each describes behavior, not implementation.",
       "source": "./"
     }
   ]

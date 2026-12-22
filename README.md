@@ -8,6 +8,7 @@ the skill that owns the task.
 - [prove-or-debunk](mixins/prove-or-debunk.md): settle a claim with an experiment and a control
 - [preferences](mixins/preferences.md): adapt to how each person likes to work
 - [tme](mixins/tme.md): test meta evaluation, which asks whether a test would notice if something went wrong
+- [retro](mixins/retro.md): let the work improve how the work is done, in this session and the next
 
 ## Use one
 
