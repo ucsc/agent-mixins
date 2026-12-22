@@ -1,0 +1,14 @@
+{
+  "name": "agent-mixins",
+  "description": "Shared working patterns for agent skills.",
+  "owner": {
+    "name": "UCSC ITS"
+  },
+  "plugins": [
+    {
+      "name": "agent-mixins",
+      "description": "Working patterns (\"mixins\") that any agent skill can apply: walk, resume, prove-or-debunk, preferences and test meta evaluation. Each describes behavior, not implementation.",
+      "source": "./"
+    }
+  ]
+}
