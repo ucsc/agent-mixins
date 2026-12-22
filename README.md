@@ -15,8 +15,9 @@ The word comes from programming ([background](https://en.wikipedia.org/wiki/Mixi
 to a class without making it the class's parent. The class keeps its own job and gains one more ability, and the same mixin
 can be added to many classes.
 
-Using the word for agent skills is our own idea, not an official feature of Claude Code or any other tool. A mixin here is just
-a short Markdown file that a skill reads. We use it like this:
+This is our own use of the word, not a feature of Claude Code or of the Agent Skills format. A mixin here is just a short
+Markdown file that a skill reads. (Docker Sandboxes also has "mixin" kits, which add tools and permissions to a sandbox. Those
+are unrelated.) We use it like this:
 
 - **A skill owns a task,** such as reviewing a pull request or running tests.
 - **A mixin adds a way of working,** such as going one item at a time. It has no task of its own.
@@ -28,13 +29,30 @@ model supplies the implementation.
 
 Without mixins, every skill would repeat the same instructions, and the copies would slowly disagree.
 
-## Behavior here, implementation in your plugin
+## Concepts only
 
-Each mixin states its intent and the behavior to expect, as short numbered rules such as `TME-2`. It names no tool, language
-or script. A capable model can meet the rules in its own way, and a better model can do so differently next year.
+This repository has no scripts, hooks or implementations, on purpose. Each mixin says why it exists and what behavior to
+expect, as short numbered rules such as `TME-2`. It names no tool or language.
 
-A plugin that uses a mixin often should also ship a concrete implementation: a tested, durable script or guide that fits its
-own tools and follows good engineering practice when it is written. See [Implementing a mixin](docs/implementing.md).
+How to meet the rules is up to you. A capable model can follow them as written. A plugin can add its own scripts where exact
+steps matter. A better model may do it differently next year, and the concept still holds.
+
+If you build one, say which mixin and version it follows, for example `Implements: agent-mixins tme v1`.
+
+## Choosing mixins
+
+Only a short index loads by default. A mixin's text is read when it is used.
+
+- **In the moment:** ask for it by name, as in "walk these with me".
+- **In a skill:** point to the mixins that suit it.
+- **For yourself:** list your choices in your preferences, such as "walk: always for pull requests" or "resume: off".
+
+## Related work
+
+- [nbp-skillforge](https://github.com/nbpadilha/nbp-skillforge) builds skills from shared text and checks for drift. It
+  shares the text itself; we share the expected behavior.
+- [weftworks](https://github.com/dfedoryshchev/weftworks) is a set of conventions and skills for working with coding agents.
+- [superpowers](https://github.com/obra/superpowers) has full workflow skills, including verification before completion.
 
 ## Install
 
@@ -43,7 +61,7 @@ own tools and follows good engineering practice when it is written. See [Impleme
 /plugin install agent-mixins@agent-mixins
 ```
 
-The rules are plain Markdown in [`skills/mixins/references/`](skills/mixins/references/), so other agents can read them too.
+Or copy the `skills/mixins` folder into your own skills folder. The rules are plain Markdown in [`skills/mixins/references/`](skills/mixins/references/), so other agents can read them too.
 
 ## Contributing
 

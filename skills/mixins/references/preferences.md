@@ -23,6 +23,8 @@ People differ in how much they want to drive. A skill should adapt to the person
 - **PREFS-5:** For actions such as commit, push, merge and force-push, support allow, ask and never. Not set means ask.
 - **PREFS-6:** Permission for one action does not cover another.
 - **PREFS-7:** Preferences never relax rules on secrets, private data or honest reporting.
+- **PREFS-8:** Let the person choose mixins, in general or for one skill: always, ask or off. Asking for one by name turns it
+  on for that task.
 
 ## When not to use it
 
