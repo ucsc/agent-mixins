@@ -3,7 +3,7 @@
 Working patterns that any agent skill can apply. We call them mixins: each one changes *how* work is done and combines with
 the skill that owns the task.
 
-- [walk](mixins/walk.md): work a list one item at a time, together
+- [walk](mixins/walk.md): work a list one item at a time, together, looking forward or back
 - [resume](mixins/resume.md): save progress and continue later without repeating work
 - [prove-or-debunk](mixins/prove-or-debunk.md): settle a claim with an experiment and a control
 - [preferences](mixins/preferences.md): adapt to how each person likes to work
