@@ -1,7 +1,7 @@
 # agent-mixins
 
-Working patterns that any agent skill can apply. We call them mixins: each one changes *how* work is done and combines with
-the skill that owns the task.
+Working patterns for AI agents. Add one to any session, skill, plugin or agent. We call them mixins: each one changes *how*
+work is done and combines with whatever owns the task.
 
 They are not tied to one kind of project. Most are general rules for getting through a list of work with an agent.
 

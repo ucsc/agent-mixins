@@ -20,7 +20,7 @@ work is carried out, not what the work is. The skill that owns the task keeps it
    - Two things that should agree, or a request with more than one direction: [report-first](report-first.md)
    - What the work cost, and how to spend less: [token-analysis](token-analysis.md)
    - Which branches are merged, waiting or need a pull request, and consolidating them: [branch-survey](branch-survey.md)
-2. If the owning skill or plugin has its own guide for the mixin, read that too. It says how the rules are met with the
+2. If the owning skill, plugin or agent has its own guide for the mixin, read that too. It says how the rules are met with the
    project's tools, and it wins where the two differ. Otherwise meet the rules in whatever way suits the task.
 3. Mixins combine. For example, walk sets the pace while prove-or-debunk settles each item.
 
