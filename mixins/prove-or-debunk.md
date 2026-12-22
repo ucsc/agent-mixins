@@ -37,4 +37,4 @@ Acting on a false claim costs real work and trust. A verdict needs evidence that
 
 ## When not to use it
 
-Current evidence already settles it, or nobody will act on it now. List it as not checked.
+Current evidence already settles it: use that evidence. Or nobody will act on it now: list it as not checked.
