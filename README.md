@@ -16,6 +16,7 @@ They are not tied to one kind of project. Most are general rules for getting thr
 - [report-first](mixins/report-first.md): compare and report the gaps before changing anything
 - [token-analysis](mixins/token-analysis.md): find where the effort went, and how to spend less next time
 - [survey](mixins/survey.md): look across a whole list first, to sort, measure and rank it before working on it
+- [wrap](mixins/wrap.md): end a session with a file the next one can continue from, and tell the other agents it affects
 
 ## Use one
 
